@@ -12,3 +12,7 @@
   X-Robots-Tag: noindex, nofollow, noarchive
 /images/work/netapp/*
   X-Robots-Tag: noindex, noimageindex
+/traveling-to/italy
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+/traveling-to/italy/*
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
